@@ -1,0 +1,23 @@
+{
+  "name": "recipes",
+  "version": "1.0.0",
+  "description": "backend application",
+  "keywords": [
+    "recipes"
+  ],
+  "homepage": "https://github.com/Mkaviii/Recipe-App#readme",
+  "bugs": {
+    "url": "https://github.com/Mkaviii/Recipe-App/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mkaviii/Recipe-App.git"
+  },
+  "license": "ISC",
+  "author": "kavitha",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
